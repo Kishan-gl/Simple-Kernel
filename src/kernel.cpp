@@ -24,7 +24,7 @@ extern "C" void kernel_main(multiboot_info *mbi)
 {
     cls();
 
-    print_string("Howdy! Welcome to Cinemint OS!\n", VGA_COLOR_LIGHT_CYAN);
+    print_string("Hey! Welcome to a simple kernel OS!\n", VGA_COLOR_LIGHT_CYAN);
     print_string("Free Memory: ");
     print_int(mbi->mem_lower + mbi->mem_upper);
     print_string("\n");
